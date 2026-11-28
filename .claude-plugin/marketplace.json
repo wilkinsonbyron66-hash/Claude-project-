@@ -1,0 +1,11 @@
+{
+  "name": "claude-project-themes",
+  "owner": { "name": "wilkinsonbyron66-hash" },
+  "plugins": [
+    {
+      "name": "living-glow",
+      "source": "./plugins/living-glow",
+      "description": "A warm, breathing theme: a soft ember core that pulses, ripples and drifts as if Claude were alive."
+    }
+  ]
+}
